@@ -1,0 +1,200 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+}
+html{
+    overflow-x: hidden;
+    max-width: 100vw;
+}
+.header{
+    background-image: url(./image/background.jpeg);
+    border: 2px solid black;
+    height: 200px;
+    width: 100%;
+    display: flex;
+}
+.box{
+    height: 100px;
+    width: 100px;
+    color: white;
+    background-color: white;
+    border-radius: 25%;
+    border: 2px solid black;
+    display: flex;
+    align-items: center;
+    margin-top: 145px;
+    margin-left: 20px;
+    background-image:url(./image/profile.jpeg);     
+    background-image: cover;
+}
+.name{
+    color: white;
+    font-size: x-large;
+    margin-top: 30px;
+}
+.img1{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    border: 2px solid black;
+    display: inline-block;
+    margin-top:0px;
+    background-image: url(./image/html.jpeg);
+}
+.img2{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    border: 2px solid black;
+    display: inline-block;
+    margin-top: 98px;
+    background-image: url(./image/css.jpeg);
+}
+.img3{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    border: 2px solid black;
+    display: inline-block;
+    margin-top: 0px;
+    background-image: url(./image/js.jpeg);
+}
+.img4{
+    min-height: 100px;
+    min-width: 100px;
+    border-radius: 50%;
+    border: 2px solid black;
+    display: inline-block;
+    margin-top: 98px;
+    background-image: url(./image/sql.jpeg);
+}
+.img5{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    border: 2px solid black;
+    display: inline-block;
+    margin-top: 0px;
+    background-image: url(./image/ms.jpeg);
+}
+.img6{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    border: 2px solid black;
+    display: inline-block;
+    margin-top: 98px;
+    background-image: url(./image/python2.jpeg);
+}
+.about{
+     padding: 55px;
+     margin: 5px;
+     line-height: 35px;
+     display: inline-block;z
+}
+.img1,.img2,.img3{
+    animation-name: img;
+    animation-duration: 1s;
+    transition: 1s;
+    animation-delay: 3s;
+}
+
+.photo1{
+    position: relative;
+    text-align: end;
+    bottom: 300px;
+    right: 50px;  
+    margin-top: 50px;
+}
+.photo2{
+    position: relative;
+    text-align: end;
+    bottom: 200px;
+    right: 100px;
+    margin-top: 0px; 
+      
+}
+.photo3{
+    position: relative;
+    text-align: end;
+    bottom: 200px;
+    right: 600px;  
+}
+.photo4{
+    position: relative;
+    text-align: end;
+    bottom: 200px;
+    right: 500px;  
+} 
+@keyframes img{
+    0%{
+        transform:translateY(500px)rotateX(500deg)scale(500%)
+    }
+}
+.img4,.img5,.img6{
+    animation-name: img1;
+    animation-duration: 4s;
+    transition: 1s;
+    animation-delay: 4s;
+    animation-timing-function: ease-in-out;
+    
+}
+@keyframes img1{
+    0%{
+        transform: scale(100%)rotate(360deg)
+    }
+}
+.box{
+    animation-name: box;
+    transition: 1s;
+    animation-duration: 1s;
+}
+@keyframes box{
+    0%{
+        transform: scale(5);
+    }
+}
+.name{
+    animation-name: name;
+    animation-duration:3s;
+    transition: 8s;
+}
+@keyframes name{
+
+    0%{
+        transform:translateY(500px)translateX(500px)
+    }
+}
+.about{
+    animation-name: about;
+    animation-duration:3s;
+    transition: 8s;
+
+}
+@keyframes about{
+    0%{
+        transform:translateY(500px)translateX(500px)
+
+    }
+    25%{
+        transform: perspective(500);
+    }
+}
+.name1{
+    animation-name: name1;
+    transition: 1s;
+    animation-duration: 8s;
+}
+@keyframes name1{
+    0%{
+        transform: scaleX(10%);
+    }
+}
+
+
+
